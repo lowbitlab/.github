@@ -26,7 +26,7 @@ Bundles come first in each section. Counts are as stated on each itch page.
 
 - [PSX 3D Mega Bundle](https://lowbitlab.itch.io/psx-3d-mega-bundle): 60 packs, 5,972 models
 - [PSX Complete](https://itch.io/s/214873/psx-complete-every-lowbit-lab-ps1-3d-pack): 60 packs
-- [Free PSX Starter Pack](https://lowbitlab.itch.io/free-psx-starter-pack): 55 models, Free
+- [Free PSX Starter Pack](https://lowbitlab.itch.io/free-psx-starter-pack): 55 models, Free, CC0 (the textures and shader extras keep their own licence)
 
 ### PS1 horror 3D packs
 
@@ -50,7 +50,7 @@ Bundles come first in each section. Counts are as stated on each itch page.
 - [PSX Night Watch - Security Office & Facility](https://lowbitlab.itch.io/psx-night-watch-security-office): 130 models
 - [PSX Horror NPCs & Monsters](https://lowbitlab.itch.io/psx-horror-npcs-monsters): 12 rigged characters, 36 animations
 - [PSX Survival Horror Weapons & Pickups](https://lowbitlab.itch.io/psx-weapons-pickups): 70 models
-- [Free PSX Horror NPCs Sampler](https://lowbitlab.itch.io/free-psx-horror-npcs-sampler): 6 rigged characters, Free
+- [Free PSX Horror NPCs Sampler](https://lowbitlab.itch.io/free-psx-horror-npcs-sampler): 6 rigged characters, Free, CC0
 
 ### PS1 town, city and transport
 
@@ -71,7 +71,7 @@ Bundles come first in each section. Counts are as stated on each itch page.
 - [PSX Night Bus & Bus Depot](https://lowbitlab.itch.io/psx-night-bus-depot): 148 models
 - [PSX Airport Terminal](https://lowbitlab.itch.io/psx-airport-terminal): 90 models
 - [PSX Retro Cars & Vehicles](https://lowbitlab.itch.io/psx-retro-cars): 19 vehicles
-- [PSX Railway Expansion - Free Sampler](https://lowbitlab.itch.io/free-psx-railway-expansion-sampler): 8 models, Free
+- [PSX Railway Expansion - Free Sampler](https://lowbitlab.itch.io/free-psx-railway-expansion-sampler): 8 models, Free, CC0
 
 ### PS1 buildings and interiors
 
@@ -87,9 +87,9 @@ Bundles come first in each section. Counts are as stated on each itch page.
 - [PSX School](https://lowbitlab.itch.io/psx-school): 90 models
 - [PSX Playground & Daycare](https://lowbitlab.itch.io/psx-playground-daycare): 146 models
 - [PSX Submarine & Ship Interior](https://lowbitlab.itch.io/psx-submarine-ship-interior): 95 models
-- [PSX 90s House - Free Sampler](https://lowbitlab.itch.io/free-psx-90s-house-sampler): 5 models, Free
-- [PSX Movie Theater - Free Sampler](https://lowbitlab.itch.io/free-psx-movie-theater-sampler): 6 models, Free
-- [PSX Library & Museum - Free Sampler](https://lowbitlab.itch.io/free-psx-library-museum-sampler): 6 models, Free
+- [PSX 90s House - Free Sampler](https://lowbitlab.itch.io/free-psx-90s-house-sampler): 5 models, Free, CC0
+- [PSX Movie Theater - Free Sampler](https://lowbitlab.itch.io/free-psx-movie-theater-sampler): 6 models, Free, CC0
+- [PSX Library & Museum - Free Sampler](https://lowbitlab.itch.io/free-psx-library-museum-sampler): 6 models, Free, CC0
 
 ### PS1 nature and biomes
 
@@ -104,9 +104,9 @@ Bundles come first in each section. Counts are as stated on each itch page.
 - [PSX Campsite & Log Cabin](https://lowbitlab.itch.io/psx-forest-campsite): 80 models
 - [PSX Rural Farm & Barn](https://lowbitlab.itch.io/psx-farm-barn): 90 models
 - [PSX Abandoned Mine & Caverns](https://lowbitlab.itch.io/psx-abandoned-mine-caverns): 109 models
-- [PSX Swamp & Bayou - Free Sampler](https://lowbitlab.itch.io/free-psx-swamp-bayou-sampler): 7 models, Free
-- [PSX Mountains & Alpine - Free Sampler](https://lowbitlab.itch.io/free-psx-mountains-alpine-sampler): 6 models, Free
-- [PSX Desert & Canyon - Free Sampler](https://lowbitlab.itch.io/free-psx-desert-canyon-sampler): 8 models, Free
+- [PSX Swamp & Bayou - Free Sampler](https://lowbitlab.itch.io/free-psx-swamp-bayou-sampler): 7 models, Free, CC0
+- [PSX Mountains & Alpine - Free Sampler](https://lowbitlab.itch.io/free-psx-mountains-alpine-sampler): 6 models, Free, CC0
+- [PSX Desert & Canyon - Free Sampler](https://lowbitlab.itch.io/free-psx-desert-canyon-sampler): 8 models, Free, CC0
 
 ### PS1 sci-fi and fantasy
 
@@ -114,7 +114,7 @@ Bundles come first in each section. Counts are as stated on each itch page.
 - [PSX Cyberpunk Neon City](https://lowbitlab.itch.io/psx-cyberpunk-neon-city): 130 models
 - [PSX Kingdom - Medieval Castle, Town & Market](https://lowbitlab.itch.io/psx-kingdom): 208 models
 - [PSX Dark Fantasy Medieval](https://lowbitlab.itch.io/psx-dark-fantasy-medieval): 92 models
-- [PSX Dark Fantasy - Free Sampler](https://lowbitlab.itch.io/free-psx-dark-fantasy-sampler): 5 models, Free
+- [PSX Dark Fantasy - Free Sampler](https://lowbitlab.itch.io/free-psx-dark-fantasy-sampler): 5 models, Free, CC0
 
 ### PS2-style
 
@@ -178,7 +178,7 @@ Bundles come first in each section. Counts are as stated on each itch page.
 - [Fantasy Magic Spells](https://lowbitlab-retrofx.itch.io/fantasy-magic-spells): 118 sounds
 - [Puzzle & Match-3 SFX](https://lowbitlab-retrofx.itch.io/puzzle-match3-feedback-sounds): 119 sounds
 - [Cozy UI Sounds](https://lowbitlab.itch.io/cozy-ui-sounds): 198 sounds
-- [Free Match-3 Puzzle SFX](https://lowbitlab-retrofx.itch.io/free-puzzle-match3-sfx-sample): 10 sounds, Free
+- [Free Match-3 Puzzle SFX](https://lowbitlab-retrofx.itch.io/free-puzzle-match3-sfx-sample): 10 sounds, Free, CC0
 
 ### 2D pixel art
 
@@ -205,8 +205,8 @@ Bundles come first in each section. Counts are as stated on each itch page.
 - [Cozy Market & Festivals](https://lowbitlab-pixelart.itch.io/honeyfield-market-festivals): 412 sprites
 - [Cozy Winter Festival](https://lowbitlab-pixelart.itch.io/honeyfield-cozy-winter-festival): 99 sprites
 - [Honeyfield Cozy Farm Audio: Four Seasons](https://lowbitlab-pixelart.itch.io/honeyfield-cozy-farm-audio): 313 sounds
-- [Free Cozy Farm Pixel Starter](https://lowbitlab-pixelart.itch.io/free-cozy-farm-pixel-starter-honeyfield): 95 sprites, Free
-- [Free Cozy Nature Sample](https://lowbitlab-pixelart.itch.io/free-cozy-nature-sample-honeyfield): 23 sprites, Free
-- [Free Market & Festival Sample](https://lowbitlab-pixelart.itch.io/free-market-festival-sample-honeyfield): 18 sprites, Free
-- [Free Farm Animals Sample](https://lowbitlab-pixelart.itch.io/free-farm-animals-sample-honeyfield): Free
-- [Free Cozy Winter Festival Sample](https://lowbitlab-pixelart.itch.io/honeyfield-cozy-winter-festival-free-sample): 10 sprites, Free
+- [Free Cozy Farm Pixel Starter](https://lowbitlab-pixelart.itch.io/free-cozy-farm-pixel-starter-honeyfield): 95 sprites, Free, CC0
+- [Free Cozy Nature Sample](https://lowbitlab-pixelart.itch.io/free-cozy-nature-sample-honeyfield): 23 sprites, Free, CC0
+- [Free Market & Festival Sample](https://lowbitlab-pixelart.itch.io/free-market-festival-sample-honeyfield): 18 sprites, Free, CC0
+- [Free Farm Animals Sample](https://lowbitlab-pixelart.itch.io/free-farm-animals-sample-honeyfield): Free, CC0
+- [Free Cozy Winter Festival Sample](https://lowbitlab-pixelart.itch.io/honeyfield-cozy-winter-festival-free-sample): 10 sprites, Free, CC0
